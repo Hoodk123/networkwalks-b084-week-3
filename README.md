@@ -45,6 +45,9 @@ nw{networkwalks_flag_260821_1}
 ## Screenshots
 
 Screenshots of the completed challenges and captured flags are included as evidence of completion.
+[https://github.com/Hoodk123/networkwalks-b084-week-3/blob/main/Screenshot%202026-11-29%20180942.png]
+[https://github.com/Hoodk123/networkwalks-b084-week-3/blob/main/Screenshot%202026-11-29%20181410.png]
+[https://github.com/Hoodk123/networkwalks-b084-week-3/blob/main/Screenshot%202026-11-29%20181515.png]
 
 ---
 
